@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Vivek Joshi, Data Analyst from India">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset="0.5" stop-color="#1b5e20"/><stop offset="1" stop-color="#827717"/></linearGradient></defs>
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#fff}.t{animation:in 1.4s ease-out both}.s{animation:in 1.4s .5s ease-out both}@keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.w{animation:move 9s ease-in-out infinite alternate}@keyframes move{from{transform:translateX(0)}to{transform:translateX(-300px)}}</style>
+<clipPath id="c"><rect width="900" height="220" rx="18"/></clipPath>
+<g clip-path="url(#c)"><rect width="900" height="220" fill="url(#g)"/>
+<path class="w" fill="#cddc39" fill-opacity="0.25" d="M0 170 Q150 130 300 170 T600 170 T900 170 T1200 170 V220 H0 Z"/></g>
+<text class="t" x="450" y="100" font-size="52" font-weight="700">Vivek Joshi</text>
+<text class="s" x="450" y="145" font-size="22">Data Analyst from India</text>
+</svg>
