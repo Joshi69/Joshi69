@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋, I’m Vivek Joshi</h1>
-<p align="center"><b>Data Analyst from India</b></p>
+<p align="center"><img src="./header.svg" width="100%" alt="Vivek Joshi, Data Analyst from India" /></p>
 
 <p align="center">
   <a href="https://www.datascienceportfol.io/VivekJoshi11"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge" alt="Portfolio" /></a>
