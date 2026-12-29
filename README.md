@@ -13,21 +13,27 @@
 
 ## Skills
 
-**Languages, databases and machine learning**
+**Programming and databases**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A1B9A?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+
+Query Optimisation · Indexing
 
 **Visualisation**
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI_(DAX)-F2C811?style=flat-square) ![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=flat-square)
 
-**Production support**
+Pivot Tables · Dashboard Development · Reporting
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Shell and Bash](https://img.shields.io/badge/Shell%2FBash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Jira basic](https://img.shields.io/badge/Jira_(basic)-0052CC?style=flat-square&logo=jira&logoColor=white) ![Trello basic](https://img.shields.io/badge/Trello_(basic)-0052CC?style=flat-square&logo=trello&logoColor=white)
+**Analytics**
 
-**Other skills**
+Data Analysis · Data Cleaning · Data Visualisation · ETL · Statistics · Business Analysis · Machine Learning · Data Validation · Data Integrity · Root Cause Analysis · Process Automation
 
-Business Analysis · Statistics · MS PowerPoint · MS Word · Google Sheets · Google Docs
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+
+Shell/Bash · Jira (basic) · Trello (basic) · Google Sheets · Google Docs · MS PowerPoint · MS Word
 
 **Soft skills**
 
