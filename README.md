@@ -13,17 +13,25 @@
 
 ## Skills
 
-**Data analysis and visualisation**
+**Languages, databases and machine learning**
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A1B9A?style=flat-square)
 
-**Python and machine learning**
+**Visualisation**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=flat-square)
 
-**Web basics**
+**Production support**
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Shell and Bash](https://img.shields.io/badge/Shell%2FBash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Jira basic](https://img.shields.io/badge/Jira_(basic)-0052CC?style=flat-square&logo=jira&logoColor=white) ![Trello basic](https://img.shields.io/badge/Trello_(basic)-0052CC?style=flat-square&logo=trello&logoColor=white)
+
+**Other skills**
+
+Business Analysis · Statistics · MS PowerPoint · MS Word · Google Sheets · Google Docs
+
+**Soft skills**
+
+Analytical Thinking · Communication · Teamwork · Leadership · Adaptability · Creativity
 
 ## Featured projects
 
